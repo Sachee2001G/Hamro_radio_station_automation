@@ -1,0 +1,659 @@
+STATION NUMBER,RADIO_TITLE,FREQUENCY,STATUS
+1,SaptaKoshi FM 90.0 MHz,90 MHz,Working
+2,Tinjure Online,Online,Working
+3,Radio Taplejung,94 MHz,Working
+4,Radio Koseli FM,97.0 MHz,Not Working
+5,Radio Himshikhar,103.3MHZ,Working
+6,Radio Vision (Jhapa),91.6 MHz,Working
+7,Radio Sankhuwasava,95.5 MHz,Working
+8,Vijayapur Fm,98.8 MHz,Working
+9,Radio Amurta,91.6 MHz,Working
+10,Ilam FM,93 MHz,Not Working
+11,FM Plus,89.1 MHz,Not Working
+12,Radio Udaypur,102.4 MHz,Not Working
+13,Itahari FM 92.5 MHZ,92.5 Mhz,Not Working
+14,Tarahara FM,102.8,Working
+15,Radio Pariwartan,89.4 MHz,Working
+16,Radio Arun,97.6 MHZ,Not Working
+17,Radio Sargam,88.8MHz,Not Working
+18,Ganatantra FM,95.1,Working
+19,UK FM,106.8,Not Working
+20,Radio Kabeli,95.8MHz,Not Working
+21,Darshan FM,101.5,Working
+22,Upahar FM,95.4,Working
+23,Radio Pariwartan Silaawaj,Online,Working
+24,Rajbanshi Online Radio,Online,Working
+25,Halesi FM,102.4 MHz,Working
+26,Radio Dibyabani,101.5MHz,Not Working
+27,Radio Belaka FM,100.9MHz,Working
+28,Radio Purbanchal,104.4MHz,Not Working
+29,Amurta FM,92.6MHz,Working
+30,Radio Sahayatri,94.2MHz,Not Working
+31,Yangrup Fm,88.5 MHz,Working
+32,Radio Kamal,Online,Working
+33,Radio Sarangi (Morang),Online,Working
+34,Radio Tamor,102 Mhz,Not Working
+35,Radio Khotang,103.3 MHz,Not Working
+36,Radio Okhaldhunga FM,105.6 MHz,Working
+37,Afno Fm Okhaldhunga,104.8,Not Working
+38,Solu FM,101.2 MHz,Not Working
+39,Samabeshi FM,92.3 MHz,Not Working
+40,Khandbari FM,105.8MHz,Working
+41,BFM,91.2 MHz,Working
+42,Radio Suseli,106.3  MHz,Not Working
+43,Popular FM 99.5,99.5MHz,Working
+44,Saptarangi  FM,101.6 MHz,Working
+45,Pathivara FM,93.6 MHz,Working
+46,Radio Unnati,92.9 MHz,Not Working
+47,Radio Jhapa,100.7 MHz,Working
+48,Radio Sathi,98.6 MHz,Not Working
+49,Sumhatlung FM,104.2 MHz,Working
+50,Eagle FM,99.4 MHz,Not Working
+51,Radio Miteree,98.2 MHz,Working
+52,Pathivara Online Radio,MHz,Not Working
+53,Radio Athrai,101.2 MHz,Not Working
+54,A One FM,99 Mhz,Not Working
+55,Nepali Sanchar Radio,Online,Working
+56,Radio Mangsebung,MHz,Working
+57,Radio All Star Online,MHz,Not Working
+58,Radio King Fm,104.1MHz,Not Working
+59,Kirat Awaj,Online,Working
+60,Radio Terhathum,92.4 MHz,Working
+61,Pakhribas FM,104.0 MHz,Working
+62,Sirish FM,92.8 MHz,Working
+63,Makalu FM,92.2 Mhz,Working
+64,Radio Nagarik,100.4 MHz,Not Working
+65,Heart FM,87.6 MHz,Working
+66,Sunakhari Radio live,91.4 Mhz,Not Working
+67,Namaste FM,107.2 MHz,Not Working
+68,Nagarik FM,107.5 MHz,Working
+69,Radio Menchhyayem,103.4 MHz,Working
+70,Khulaasa News,Online,Working
+71,Radio Chaudandigadhi FM,94.4,Working
+72,Naya Aviyan FM,99 MHz,Not Working
+73,Radio BSC Nepal,91.8 MHz,Not Working
+74,Radio Nagarik Chaso,Online,Working
+75,Radio Chinari,Online,Working
+76,Radio Mantra,105.4,Not Working
+77,Radio laligurans,105.2MHz,Working
+78,Radio Baiteshwor,94.5,Working
+79,Hamro Radio,103.4 MHz,Working
+80,Sky FM,106.6 MHz,Working
+81,Red FM,101MHz,Working
+82,Radio Bhojpur FM,93.8MHz,Not Working
+83,Radio Birat,88.5MHz,Not Working
+84,Radio Everest,96.8MHz,Working
+85,Radio Khabarpalika,88.7MHz,Working
+86,VSansar Online Radio,Online,Working
+87,Radio Entertainment,Online,Working
+88,Prime FM Morang,105.2 MHz,Working
+89,Radio Fikkal,90.6 Mhz,Not Working
+90,Chhathar Fm,95.3,Not Working
+91,Advance FM,101.8MHz,Working
+92,Aagan FM,89.6 MHz,Not Working
+93,Radio Birgunj,99 MHz,Working
+94,Radio Janakpur,97MHz,Not Working
+95,Radio Darpan,88.4 MHZ,Working
+96,Radio Ekata,92.4 MHz,Working
+97,Radio Baadal,89 MHz,Not Working
+98,Radio Madhesh,89.3 MHz,Working
+99,Radio Mithila,100.8 MHz,Working
+100,Janaknandani F.M,95.5MHz,Not Working
+101,Radio Malangwa,95.6 MHz,Working
+102,Mithilanchal FM,105,Not Working
+103,Radio Bara,106.6 MHz,Not Working
+104,Radio Sarlahi,105.7 Mhz,Not Working
+105,Radio Samagra,107,Not Working
+106,Dhadkan Fm,91.8MHz,Working
+107,Radio Juntara,103.4MHz,Not Working
+108,Radio Suprim,88.7,Not Working
+109,Gujaramai Fm,99.7MHz,Not Working
+110,Radio Samagra Madhesh,90.4 MHz,Not Working
+111,Rautahat FM,90.8mhz,Working
+112,Radio Kalaiya,101.7 MHz,Working
+113,Radio Barathawa,101.1 MHz,Not Working
+114,Madhesh Jana Aawaj FM,98.6 MHz,Not Working
+115,Bhojpuriya FM,92.8 MHz,Working
+116,Radio Bandhan,99.2 MHz,Working
+117,Radio Bagmati,91.5MHz,Not Working
+118,Darshan Fm Online,Online,Not Working
+119,Radio Gangajal,87.8,Not Working
+120,Radio Madhesh FM,106.6,Working
+121,Bajjika FM,99.4,Not Working
+122,Radio Bindas,94.8 MHz,Working
+123,Gunjan FM,105.3 MHz,Working
+124,Radio Bardibas,94 MHz,Not Working
+125,Swarnim FM,96.3 MHz,Not Working
+126,Radio Sanskriti,98.2MHz,Not Working
+127,Barahathawa FM,101.1MHz,Not Working
+128,Narayani FM 103.8 MHz,103.8 FM,Working
+129,Colors FM,102.4 MHz,Working
+130,Radio Tharuhat,Online,Not Working
+131,Katahariya FM,93.8 MHz,Not Working
+132,Apan FM,96.8Mhz,Working
+133,Radio Durga Bhagawati,96.6 MHz,Not Working
+134,Radio Barsha,91.1,Working
+135,Naya Aasha FM,89.3MHz,Working
+136,Dudhmati FM,104MHz,Working
+137,Radio Dhanushadham,107.3MHz,Not Working
+138,Samad FM,102.6 MHz,Not Working
+139,Radio Rudraksha,98.8 MHz,Working
+140,Radio Samarpan,98.2 MHz,Working
+141,Radio Nagarik,90.8 MHz,Not Working
+142,Radio Simara,91.2  Mhz,Not Working
+143,Maulapur FM,100.7MHz,Working
+144,Radio Pokhariya,105.8MHz,Working
+145,Radio Bijayabasti,90.1 MHz,Working
+146,Radio Terai,107 MHz,Not Working
+147,Bhorukawa FM,92.8 MHz,Working
+148,Kochila  FM,91.5 MHz,Working
+149,Radio Tufan,102.4 Mhz,Not Working
+150,Radio Rupantaran,106.3MHz,Not Working
+151,Online FM,Online,Not Working
+152,Radio Salhesh,88.8 MHZ,Not Working
+153,Bishwas FM,93.6 MHz,Not Working
+154,C FM,94.7MHz,Not Working
+155,Radio Jaleshwarnath,90.4MHz,Not Working
+156,Indreni FM,97.6 MHz,Working
+157,Radio Dhalkebar,91.3MHz,Working
+158,Radio Swagatam,89MHz,Working
+159,Radio Saugat,88.1 MHz,Working
+160,Radio Nigarani,107MHz,Working
+161,Radio Smart,107.8MHz,Working
+162,Radio Kolhabi,104.1 MHz,Not Working
+163,Radio Bhiswa FM,107.6MHz,Not Working
+164,Dhukdhuki FM,95.2 MHz,Not Working
+165,Sanskar FM,95.6 MHz,Not Working
+166,Radio Jay Madhes,93.5MHz,Not Working
+167,My Fm Online,Online,Working
+168,Gadhimai FM,91.4MHz,Working
+169,Birgunj Network FM,Online,Working
+170,Music Maithili,Online,Working
+171,Radio Madhuban,Online,Working
+172,Radio Sargam,93MHz,Working
+173,Radio Kanchan Online,Online,Not Working
+174,Radio Gaushala,93.6MHz,Not Working
+175,Radio Dhanush,99.7MHz,Working
+176,Saptari FM,98.5MHz,Not Working
+177,Radio Public,93.3MHz,Working
+178,Bajjikanchal FM,89.2MHz,Working
+179,Radio Phoolbari,105.4 MHz,Not Working
+180,Radio Samaya,88.2MHz,Not Working
+181,Ujyaalo Radio Network,90.0 MHz,Working
+182,Radio Kantipur,96.1 MHz,Working
+183,Radio Audio Full Time Comedy,106.3 MHz,Working
+184,BBC Nepali,103 MHz,Working
+185,Nepali Radio Network,99.1MHz,Working
+186,Synergy FM,91.6 MHz,Working
+187,Metro Fm,94.6,Working
+188,Classic FM,101.2 MHz,Not Working
+189,Metro Traffic FM,95.5 MHz,Working
+190,Citizen FM,97.5 MHz,Working
+191,Swadesh FM,93.2 MHz,Working
+192,Kool FM,90.3 MHz,Working
+193,Times FM,90.6 MHz,Working
+194,Chitwan Radio Network,Online,Working
+195,CIN,Online,Working
+196,Grace FM,107.6 MHz,Working
+197,KEEPS FM,98.3 MHz,Working
+198,Radio Melamchi,107.2 MHz,Working
+199,Radio Langtang,90.3 MHz,Working
+200,Bhaktapur FM,105.4 MHz,Working
+201,24 Online Radio,Online,Not Working
+202,QN Radio,Online,Working
+203,Radio Deshantar,100.3 MHz,Working
+204,Radio Harpal,90.9 MHz,Working
+205,Newa FM,106.6 MHz,Working
+206,Radio Bharatpur,105.2 MHz,Not Working
+207,Radio Janata,89.1 MHz,Not Working
+208,Prime Fm,104.5 Mhz,Working
+209,Radio Chitwan,94.6 MHz,Not Working
+210,Radio Himalayan,99.7 Mhz,Working
+211,Radio Ramechhap,95.8 Mhz,Working
+212,BODHI FM,Online,Working
+213,Radio Roshi,101.6 MHz,Working
+214,Radio Netrajyot,106.6 MHz,Working
+215,Kalika F.M,95.2 MHz,Working
+216,Image FM,97.9 MHz,Working
+217,Image News,103.6 MHz,Working
+218,Triveni Times FM 100.6,100.6Mhz,Working
+219,Radio Nepal,100.0 MHz,Working
+220,Radio Sagarmatha,102.4 MHz,Working
+221,Radio Annapurna Nepal,94 MHz,Working
+222,Music City,Online,Working
+223,Radio City,98.8 MHz,Working
+224,Radio Nepalbani,94.9 MHz,Not Working
+225,Radio Thaha Sanchar FM (Kathmandu),99.4 HMz,Working
+226,Radio Kathmandu,92.1 MHz,Working
+227,Radio Upatyaka,87.6 MHz,Working
+228,Radio Jana  Sanchar,107.9 MHz,Working
+229,Radio Makawanpur,101.3 MHz,Working
+230,Hetauda FM,96.6 MHz,Working
+231,Hits FM,91.2 MHz,Working
+232,Antenna Foundation Nepal,Online,Working
+233,Radio Annapurna,93.4Mhz,Working
+234,Nuwakot FM,106.8 MHz,Not Working
+235,ACORAB,Online,Working
+236,Ichchhakamana FM,102.4 MHz,Not Working
+237,RADIO SAAJHA CHAUTARI,MHz,Not Working
+238,Radio Nikash,93.4 MHz,Not Working
+239,Radio Jalpa,104.5 MHz,Not Working
+240,Hajurko Radio,102.1 MHz,Working
+241,Radio Candid,92.7  MHz,Working
+242,Kalinchowk FM,106.4 MHz,Working
+243,Radio Kairan,96.4,Not Working
+244,Radio Energy 106.2 MHz,106.2,Working
+245,Radio Bhimeshwar,Online,Working
+246,Radio Comedy Champion,Online,Working
+247,Radio Sindhuli Gadhi,92 MHZ,Working
+248,Broad FM,94.9 MHz,Working
+249,Radio Himali,101.7,Working
+250,Janata Radio,Online,Working
+251,Sandarva Sanchar Radio,Online,Working
+252,Radio Aaha,104.5,Working
+253,Dudhauli Fm,97.2,Not Working
+254,Radio Bagmati,107.4MHz,Working
+255,Rastriya Sandesh,Online,Not Working
+256,Jagaran Radio Online,Online,Working
+257,FM Adhyatma Jyoti,104.8 MHz,Working
+258,Nepal Network,Online,Working
+259,Radio Paryabaran,104.2 MHz,Working
+260,BBC World Service English,106.3MHz,Working
+261,Nepaliko Radio,88.8 MHz,Working
+262,Radio Nagarik,96.5 MHz,Not Working
+263,Radio Makawanpur gadi,95 MHz,Not Working
+264,Radio Mero Fm,93.3 MHz,Working
+265,Radio Thaha Sanchar FM (Hetauda),99.6 MHz,Working
+266,Capital FM,92.4 MHz,Working
+267,Headlines & Music FM,97.2 MHz,Working
+268,Nawalpur FM,104.7 MHz,Working
+269,Radio Himalaya,MHz,Working
+270,Radio Satellite,105.5 MHz,Working
+271,Radio Nation,103.9 Mhz,Working
+272,Music Joy Radio,MHz,Working
+273,Radio Jugal,98.1  MHz,Working
+274,Radio Artha Sarokar,Online,Working
+275,Kalika FM Musical,91 Mhz,Working
+276,Sanatan Radio Network,Online,Not Working
+277,Radio Siddhababa,98.4 Mhz,Working
+278,Radio Jhankar,97.5 MHz,Working
+279,Radio Mission,105.3 MHz,Not Working
+280,Sarobar Radio Network,Online,Not Working
+281,Radio Marin,102.7,Not Working
+282,Baideshik Rojgar,Online,Working
+283,Gurkha Radio,Online,Not Working
+284,Vision FM (Okhaldhunga),90.5 MHz,Not Working
+285,Radio Mirmire,89.4 MHz,Working
+286,Radio Shweta Shardul,93.6MHz,Working
+287,Unique FM,90MHz,Working
+288,BP Bichar Radio,Online,Not Working
+289,Kingdom Voice FM,102.1MHz,Working
+290,Radio ABC,89.8MHz,Working
+291,Khozee Radio,Online,Working
+292,Radio Indreni,Online,Not Working
+293,Radio Jhurjhure,90.6MHz,Working
+294,Tamakoshi FM,95MHz,Working
+295,Radio Bihani,97.6 MHz,Working
+296,Radio Arpan,104.5 MHz,Working
+297,Radio Rajmarga,92.1 MHz,Working
+298,Radio Top Town,107.0 MHz,Not Working
+299,Neelkantha FM,98.5 MHz,Working
+300,Radio Shivashakti,98.3 MHz,Working
+301,Relation FM,88 MHz,Working
+302,Radio Sailung,92.7 MHz,Not Working
+303,Radio Planet,89.1 MHz,Working
+304,Radio Madi,107.6 MHz,Working
+305,BFBS Gurkha Radio,Online,Working
+306,Hamro FM,94.0 MHz,Working
+307,Radio Sahino,89.8MHz,Working
+308,Sindhu FM,102.8 Mhz,Not Working
+309,Radio Jiri,94.0 MHz,Working
+310,Radio Tiphadee,99.1 MHz,Working
+311,Radio Lokpriya Netrajyoti,106.6Mhz,Working
+312,Helambu FM,89.6MHz,Working
+313,Radio Bijayakilla,93 MHz.,Working
+314,Radio Narayani (Online),Online,Not Working
+315,Shakti FM,103.4 MHz,Not Working
+316,Radio Rasuwa,102.1 MHz,Not Working
+317,Radio Mahabharat,90.8 MHz,Not Working
+318,Radio Anmol,90 Mhz,Working
+319,Mix FM,89.4 MHz,Not Working
+320,Radio Bulletin,89.7  Mhz,Working
+321,Radio Chimteshwor,90.9 MHz,Not Working
+322,Radio Bharosa,Online,Working
+323,Radio Manahari FM,104.3 Mhz,Not Working
+324,Radio Sandesh 106.9,106.9 MHz,Not Working
+325,Radio Sauraha,Online,Working
+326,Radio Swabhiman,Online,Working
+327,Radio Dhading,106 MHz,Working
+328,Best FM,88.1 MHz,Working
+329,Radio Indrasarowar,105.8 MHz,Working
+330,Shepherd FM (Chitwan),89.2  MHz,Not Working
+331,Radio Palung,107.2 MHz,Working
+332,Chitwan Online FM,Online,Not Working
+333,Radio Olive Nepal,Online,Working
+334,Radio Shepherd (Dhulikhel),89.2 MHz,Not Working
+335,Shikhar FM,102.7MHz,Working
+336,Krishi Radio,101.5MHz,Working
+337,Daman FM,90.8 MHz,Working
+338,Radio Raksirang,94.9MHz,Not Working
+339,Good News FM,105.1MHz,Working
+340,Great FM,106.4 MHz,Working
+341,Radio Madhuganga,96.8 MHZ,Working
+342,Radio Aakashganga,88.5 MHz,Not Working
+343,Sumiran FM,100.9MHz,Working
+344,Sunkoshi FM,90MHz,Not Working
+345,Chandra Surya FM,Online,Not Working
+346,Radio Lekali Online,Online,Not Working
+347,Meropatra Online Radio,Online,Working
+348,Samata Radio,Online,Not Working
+349,Radio Janasanchar,107.9MHz,Working
+350,Radio Basti,107MHz,Not Working
+351,Nepali Online Radio,Online,Working
+352,Tamang Radio,Online,Not Working
+353,Gurung Radio,Online,Working
+354,Radio Deshbyapi,Online,Working
+355,CIN Nepal Online Radio,Online,Not Working
+356,Hetauda Online Radio,Online,Working
+357,Radio Chitwan Aawaj,Online,Not Working
+358,Radio Nepal Jyoti,Online,Working
+359,Hamro Rapti FM,88.5 MHZ,Not Working
+360,Nepal FM Network,91.8 MHz,Working
+361,Global Online Radio,Online,Working
+362,Everest FM,93 MHz,Working
+363,Radio Resunga,106.2 MHz,Working
+364,Radio Safalta,103.4 MHz,Not Working
+365,Radio Chhimkeshwori,106.2 MHz,Working
+366,Bhanu FM,106.9 MHz,Not Working
+367,Radio Muktinath,90.8 MHz,Not Working
+368,Radio Sambridha Nepal,92 MHz,Working
+369,Radio Sarangkot,104.6MHz,Not Working
+370,Radio Hemja,88.5MHz,Not Working
+371,Radio Galkot,102.4,Working
+372,Radio Sambridha Nepal (Nesdo Fm),92.6,Not Working
+373,ARK FM,Online,Working
+374,Radio Kaski 96.5,96.5MHz,Not Working
+375,Galyang FM,92.2 MHz,Working
+376,Radio Syangja,89.6MHz,Working
+377,Radio Bihani,89.0 MHz,Not Working
+378,Myagdikali FM 88.2 Mhz,88.2MHz,Working
+379,Radio Satyabani,104MHz,Not Working
+380,24 Asal Sathi Radio,98.9MHz,Working
+381,Radio Didibahini,95.2 MHz,Working
+382,Radio Bandipur FM,88.8 MHz,Working
+383,Mero Sathi FM,107.2 MHz,Not Working
+384,Shuklagandaki FM,97.6 MHz,Working
+385,Damauli FM,94.2MHz,Working
+386,Radio Barahi,99.2 MHz,Not Working
+387,Dhaulagiri Fm,98.6 Mhz,Working
+388,Choice FM,90.4 MHz,Not Working
+389,Radio Marsyangdi,95 MHz,Working
+390,Radio Madhyabindu,101 MHz,Working
+391,Radio Kawasoti,102.6 MHz,Working
+392,Radio Lamjung,91.8 MHz,Not Working
+393,Radio Sarathi,107.4 MHz,Not Working
+394,Machhapuchhre FM,91 MHz,Working
+395,Radio Kushum,90 MHz,Not Working
+396,Radio Sarangi (Pokhara),101.3 Mhz,Not Working
+397,Radio Burtibang,95.6 MHz,Not Working
+398,Radio Samarthya,Online,Not Working
+399,Darpan FM,99.2 MHz,Working
+400,Radio Lekhnath,106.6 Mhz,Not Working
+401,Radio Chapakot,91.6 MHz,Not Working
+402,Galkot FM,102.4 Mhz,Not Working
+403,Power FM,95.6 Mhz,Working
+404,3 Angels Community Radio,94.6 MHz,Not Working
+405,Radio Sunwal,90.7 MHz,Not Working
+406,Radio Devghat,102.6 MHz,Working
+407,Radio Chautari,91.4 Mhz,Working
+408,Happy FM,103.8 MHz,Not Working
+409,Radio Aandhikhola,Online,Working
+410,Radio Gurkhali,106 Mhz,Working
+411,Bhairab Radio,Online,Not Working
+412,Nsanchar Online Radio,Online,Working
+413,Radio Saligram,100.6MHz,Working
+414,Shubheksha FM,96.6,Not Working
+415,24 Nepali Online Radio,Online,Working
+416,Radio Lakecity,96.2MHz,Not Working
+417,Radio Paschim Pokhara,107.9MHz,Working
+418,Apostle FM,102.6MHz,Working
+419,Radio Bhotewodar,90.8MHz,Working
+420,Syangja Radio,Online,Working
+421,Panchase FM,102.8 MHz,Working
+422,Radio Janani,90.6 MHz,Not Working
+423,Radio Manasalu,103.9MHz,Not Working
+424,Radio Bungal,98.3MHz,Not Working
+425,Radio Rodhi,Online,Working
+426,Radio Risti,Online,Not Working
+427,Radio Dhorpatan,104.1 MHz,Not Working
+428,Hare Krishna FM,98.5MHz,Working
+429,Radio Gaatha,105.4MHz,Not Working
+430,Aandhikhola Online Radio,Online,Working
+431,Sayapatri FM,91.6MHz,Not Working
+432,Khasyauli FM,91.8 MHz,Working
+433,Radio Tulsipur FM,100.2 MHz,Working
+434,Radio Madi Aawaj,98.6 MHz,Working
+435,Radio Buddha Awaaz,89.6 MHz,Working
+436,Vijaya FM 101.6 MHz,101.6 FM,Not Working
+437,Heart Beat F.M.,91.3,Working
+438,Radio Lumbini,96.8 MHz,Working
+439,Butwal FM,94.4 MHz,Working
+440,Radio Sarada,99.2 MHz,Working
+441,Radio Palpa,97.1 MHz,Working
+442,Radio Holeri FM,102.5 MHz,Working
+443,Dautari FM,105.8 MHz,Not Working
+444,Radio Simana,106.9 MHz,Working
+445,Radio Lumbini,96.8 MHz,Working
+446,Radio Dhurkot,102.2 Mhz,Not Working
+447,Radio Bangalachuli,91.7,Working
+448,Radio Suddhodhan,95.1MHz,Working
+449,Radio Rajapur,88.6,Not Working
+450,Sambad FM,98.3 MHz,Not Working
+451,Suryamukhi FM,88.8 MHz,Working
+452,Online Radio Nabin Sanchar,Online,Not Working
+453,Radio Pathsala Nepal,104 MHz,Not Working
+454,Radio Sanjiwani FM,91MHz,Not Working
+455,Radio Sanobheri FM,100.8 MHz,Working
+456,Radio Famous Fm,94.3,Not Working
+457,Sandhikharka FM,89.8 MHz,Working
+458,Radio Kapilvastu,104.2MHz,Not Working
+459,Radio Jaljala,96.4 MHz,Working
+460,Radio Sambriddhi,98.1MHz,Not Working
+461,Radio Sunchhahari,101.5 MHz,Working
+462,Radio Sitganga,107.9,Not Working
+463,Shreenagar FM,93.2 MHz,Not Working
+464,Radio Janmabhumi,Online,Working
+465,Radio Nayan,Online,Not Working
+466,Radio Chhatrabhumi,93.6MHz,Not Working
+467,Radio Paschimanchal FM,99.4MHz,Not Working
+468,Radio Prakriti,93.4 MHz,Not Working
+469,Community Radio Sky FM,90.4 MHz,Working
+470,Radio Times,94.8 MHz,Working
+471,Radio Highway,103.5 MHz,Not Working
+472,Radio Parasi,90.2 MHz,Not Working
+473,Radio Madanpokhara FM,106.9 MHz,Working
+474,Radio Mandavi FM,97MHz,Working
+475,Radio Mukti,95.5 MHz,Not Working
+476,Radio Sanket,93.0 MHz,Not Working
+477,Tilottama FM,96.4 MHz,Not Working
+478,Radio pallawee,95.2 MHz,Not Working
+479,Radio Madhyapaschim,91.4 MHz,Working
+480,Online Radio Tribeni (Rolpa),Online,Working
+481,Radio Swargadwari FM,88.4 MHz,Working
+482,Rupandehi FM,102 Mhz,Working
+483,Tinau FM,98.2 MHz,Working
+484,Radio Hapure,89.4 Mhz,Not Working
+485,Radio Rampur,103.6 Mhz,Working
+486,Radio Rolpa,93.8 Mhz,Not Working
+487,Radio Namaste,92.8 MHz,Working
+488,Radio Sangeet,92.4 MHz,Not Working
+489,Radio Sajha Online,Online,Working
+490,Kiss FM,89.3 MHz,Not Working
+491,Ruru FM,94.8 MHz,Not Working
+492,Radio Deurali,101.0 MHz,Not Working
+493,Radio Mayadevi,106.1MHz,Working
+494,Radio Kanchan,95.8 MHz,Not Working
+495,Unique FM,94.2 MHz,Not Working
+496,Radio Mahila Aawaj,90.0 MHz,Not Working
+497,Radio Malarani,95.7 MHz,Not Working
+498,Radio Malmala,88.6 MHz,Not Working
+499,Radio Sandesh,89.8 MHz,Working
+500,Online Radio Darpan,Online,Working
+501,Siddhartha  FM,98.8 MHz,Working
+502,Radio Devdaha,106.6 MHz,Not Working
+503,Radio Pratibodh F.M,102.4 Mhz,Not Working
+504,Radio Maurakhara FM,106.5 MHz,Working
+505,Radio Jugar FM,Online,Working
+506,Radio Rukmini,92.2 MHz,Not Working
+507,Kohalpur FM,101.5 MHz,Not Working
+508,Radio Shringeshwor (SFM),104.4 Mhz,Not Working
+509,Radio Purbirukum,103.2 MHz,Not Working
+510,Radio Puspanjali,97.4 MHZ,Not Working
+511,Radio Bageshwori FM,94.6 MHz,Not Working
+512,Jhuleni FM,104.7,Not Working
+513,Radio Mission,90.6MHz,Not Working
+514,Radio Sworgabhumee FM,93MHz,Not Working
+515,Radio Hamro Pahunch,89MHz,Not Working
+516,Radio Kutumba,97.8,Not Working
+517,Radio Moti,88.4Mhz,Not Working
+518,Radio Dhorbarahi,103.8MHz,Not Working
+519,Geruwa FM,90.7MHz,Not Working
+520,Radio Sainamaina,91.0 MHz,Not Working
+521,Radio Malashree,100.5 MHz,Not Working
+522,Radio Panini FM,99.1MHz,Not Working
+523,Swargadwari Online Radio,Online,Working
+524,Radio Jagaran Butwal,93.6 MHz,Not Working
+525,Bharosa FM,104.9MHz,Not Working
+526,Radio Daunne,103.4 MHz,Not Working
+527,Radio Bhuwar Bhawani,98.8MHz,Not Working
+528,Community Radio Banganga,90.6MHz,Not Working
+529,Radio Voice FM,104.5MHz,Not Working
+530,Radio Namaste (Ghorahi Dang),Online,Working
+531,Radio Chhimeki,107.2MHz,Working
+532,Radio Morning Star,90MHz,Working
+533,Radio Bijaynagar,100.7MHz,Not Working
+534,Radio Rapti Views Online,Online,Not Working
+535,Jyotish FM,Online,Not Working
+536,Bhairahawa FM,97.3MHz,Not Working
+537,Radio Sabhyata,99.5MHz,Not Working
+538,Saru Online Radio,Online,Working
+539,Radio Gautam Buddha,98.4MHz,Not Working
+540,Rolpa Media Online Radio,Online,Not Working
+541,Radio Bheri  FM 98.6 & 102.7 Mhz,98.6 & 102.7 MHz,Working
+542,Radio Akala,105.3 MHz,Not Working
+543,Jagaran FM Surkhet,90.8 MHz,Not Working
+544,Dolpa FM,101.4MHz,Not Working
+545,Radio Janapriya,102.4 MHz,Not Working
+546,Radio Jwala Fm,100.4,Not Working
+547,Radio Madhaypahad,88.2 MHZ,Not Working
+548,BG FM,93.6 MHz,Not Working
+549,Radio Dadadara,104,Not Working
+550,Radio Naya Nepal,98.2 MHz,Not Working
+551,Radio Naya Karnali FM,102.8 MHz,Not Working
+552,Radio Karnali FM Jumla,105.2 MHz,Not Working
+553,Radio Tila Aawaj,106.7MHz,Not Working
+554,Radio Matribhumi,96.5MHz,Working
+555,Radio Shreenagar FM,102 MHz,Not Working
+556,Pradesh FM,105.0 MHz,Working
+557,Radio Aafno FM (Rukum),90.4 MHz,Working
+558,Dullu FM,101.5 MHz,Working
+559,Radio Chankheli,98.8 MHz,Not Working
+560,Dhurbatara FM,89.8 MHz,Working
+561,Radio Prithivi FM,102.2MHz,Working
+562,Mudkechula FM,93.5MHz,Not Working
+563,Radio Hamro Paila FM,91.6 MHz,Not Working
+564,Radio Jajarkot,105.6 MHz,Not Working
+565,Radio Kapurkot,106.7 MHz,Working
+566,Radio Tahalka,91.9 MHz,Working
+567,Radio Samabeshi Aawaj,102MHz,Working
+568,Radio Madhyapahad,88.2MHz,Not Working
+569,Radio Bheriganga,Online,Working
+570,Radio  Aarambha,97.5 MHz,Not Working
+571,Radio Rapti,104.8  MHz,Working
+572,Bulbule FM,103.4 MHz,Not Working
+573,Radio Hamro Samabeshi,98.3,Not Working
+574,Online Radio Rangin,Online,Working
+575,Radio Chaurjahari,94.8 MHz,Working
+576,Radio Sajha Aawaj,90.9MHz,Not Working
+577,Radio Surkhet,90.2MHz,Not Working
+578,Radio Sannitriveni,97.1MHz,Not Working
+579,Radio Khesmamalika FM,91.6MHz,Not Working
+580,Radio Mugu,107.4MHz,Not Working
+581,Unique FM,97.6 MHz,Working
+582,Radio Mansarowar,92.1MHz,Working
+583,Kageshwori FM,91.1Mhz,Working
+584,Tikapur FM,101 MHz,Working
+585,Dinesh FM 93.8 Mhz,93.8 MHz,Working
+586,Radio Gurbaba FM,89.7Mhz,Working
+587,Radio Ramaroshan,92.0 MHz,Not Working
+588,Krishnasar FM,94 MHz,Working
+589,Himal FM,90.2 MHz,Working
+590,Hamro malika FM,99.00 Mhz,Working
+591,Radio Kanchanpur,90.2 MHz,Not Working
+592,Radio Prabhu FM,102.6,Not Working
+593,Radio Kamalbazar,92.3,Not Working
+594,Radio Sudur Sanchar,106.5MHz,Not Working
+595,Radio Gaunghar,106.4 MHz,Not Working
+596,Radio Naya Nepal FM,104.5,Not Working
+597,Radio Serofero,90.2MHz,Not Working
+598,Radio Shimbhunath,104.9,Not Working
+599,Smart FM,106.5MHz,Working
+600,Radio Paschim Today,88.8 MHz,Not Working
+601,Radio Dhangadhi,90.5 MHz,Not Working
+602,Darchula FM,90.0 MHz,Not Working
+603,Radio Sathi FM,95 MHz,Not Working
+604,Radio Tiger,99.2 MHz,Working
+605,Shuklaphanta FM,99.4 MHz,Working
+606,Radio Bajhang,91MHz,Working
+607,Radio Society FM,89 & 107.1 MHz,Working
+608,Kites FM,91.8 MHz,Working
+609,RADIO BUDHINANDA FM,96.5 MHz,Working
+610,Radio Janamukhi,97.0 MHz,Not Working
+611,Radio Namaste,96.5 MHz,Not Working
+612,Radio Paschim Awaj,104.7 MHz,Not Working
+613,Radio Amargadhi,97.4 MHz,Working
+614,Radio Belauri,105MHz,Not Working
+615,Radio Ninglashaini FM,94MHz,Working
+616,Radio Paurakhi,90.4 MHz,Not Working
+617,Radio Bannigadhi,93.4 MHz,Not Working
+618,Radio Sanfebagar,101 Mhz,Working
+619,Radio Rastriya,89.8 Mhz,Working
+620,Shaileshwori FM,105.9 MHz,Not Working
+621,Radio Sudoorawaz,95MHz,Not Working
+622,Radio Unity,92.2MHz,Not Working
+623,Kathariya Online Radio,Online,Not Working
+624,Afno FM,104.8 MHz,Working
+625,Radio Seven Star,99.2 MHz,Not Working
+626,Saipal FM,100.6 MHz,Working
+627,Radio Bajura,104 MHz,Not Working
+628,Radio Khalanga,107.6 MHZ,Not Working
+629,Radio Kailali,103.7 MHz,Working
+630,Radio Ghanteshwor,Online,Not Working
+631,NepalBodh,Online,Working
+632,Radio Manko Majheri,91 MHz,Not Working
+633,Jayaprithvi FM,96.3 MHZ,Working
+634,NB Radio Network,Online,Working
+635,Radio Badimalika,95.2 MHZ,Not Working
+636,Radio Lipulek,99.6 MHz,Working
+637,Radio Ganatantra Aawaj,102.7 MHz,Working
+638,Radio Baitadi,95.4 MHz,Not Working
+639,Radio Active FM,97.2 MHz,Not Working
+640,Radio Melauli,101.2MHz,Working
+641,Radio Sunaulo FM,105.6MHz,Not Working
+642,Radio KBM,89.9MHz,Not Working
+643,Radio Attariya,92MHz,Working
+644,Radio Panchadewal,88.6MHz,Not Working
+645,Radio Nalagad,96.9MHz,Not Working
+646,Radio Shubhakalika FM,99.1MHz,Not Working
+647,Radio KMC,104.6MHz,Not Working
+648,Radio Api FM,88MHz,Not Working
+649,Radio Lokdarpan,94.6MHz,Not Working
+650,Radio Ghodaghodi FM,88.3MHz,Not Working
+651,Community Radio Jhilimila,107.8MHz,Not Working
+652,Radio Khaptad Awaz,97.7MHz,Not Working
+653,Radio Fulariya,Online,Not Working
+654,Radio Jorayal,104.2MHz,Working
+655,Radio Kedar,91.6MHz,Not Working
+656,Radio Badikedar,106.2MHz,Not Working
+657,Radio Doti,98.05 MHz,Not Working
+658,Radio Shyamlatal,Online,Working
